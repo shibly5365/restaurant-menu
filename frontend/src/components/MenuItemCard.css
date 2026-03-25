@@ -1,0 +1,99 @@
+.menu-item-card {
+  padding: 0.75rem 0;
+  border-bottom: 1px dashed rgba(255,255,255,0.08);
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.menu-item-card:last-child {
+  border-bottom: none;
+}
+
+.menu-item-header {
+  flex: 1;
+}
+
+.menu-item-name-row {
+  display: flex;
+  align-items: baseline;
+  gap: 0;
+  flex-wrap: nowrap;
+}
+
+.menu-item-name {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #e0e0e0;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 85%;
+}
+
+.menu-item-price {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #e0e0e0;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+
+.menu-item-desc {
+  font-size: 0.78rem;
+  color: #7a7a7a;
+  margin-top: 0.3rem;
+  line-height: 1.5;
+  max-width: 400px;
+}
+
+.menu-item-actions {
+  display: flex;
+  gap: 0.4rem;
+  flex-shrink: 0;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.menu-item-card:hover .menu-item-actions {
+  opacity: 1;
+}
+
+.item-action-btn {
+  font-size: 0.7rem;
+  padding: 0.25rem 0.6rem;
+  border-radius: 2px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.item-action-btn.edit {
+  background: rgba(201, 168, 76, 0.15);
+  color: #c9a84c;
+  border: 1px solid rgba(201, 168, 76, 0.3);
+}
+
+.item-action-btn.edit:hover {
+  background: rgba(201, 168, 76, 0.3);
+}
+
+.item-action-btn.delete {
+  background: rgba(212, 37, 58, 0.1);
+  color: #d4253a;
+  border: 1px solid rgba(212, 37, 58, 0.3);
+}
+
+.item-action-btn.delete:hover {
+  background: rgba(212, 37, 58, 0.25);
+}
+
+@media (max-width: 600px) {
+  .menu-item-actions { opacity: 1; }
+  .menu-item-name { font-size: 0.78rem; }
+}

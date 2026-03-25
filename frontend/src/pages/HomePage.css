@@ -1,0 +1,92 @@
+.home-page {
+  min-height: calc(100vh - 70px);
+  background:
+    radial-gradient(ellipse at 20% 50%, rgba(201,168,76,0.04) 0%, transparent 60%),
+    radial-gradient(ellipse at 80% 50%, rgba(58,143,212,0.04) 0%, transparent 60%),
+    #0a0a0a;
+}
+
+.home-hero {
+  min-height: calc(100vh - 70px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 4rem 2rem;
+  position: relative;
+}
+
+.home-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 60px,
+      rgba(201,168,76,0.02) 60px,
+      rgba(201,168,76,0.02) 61px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      transparent,
+      transparent 60px,
+      rgba(201,168,76,0.02) 60px,
+      rgba(201,168,76,0.02) 61px
+    );
+  pointer-events: none;
+}
+
+.home-hero-content {
+  position: relative;
+  z-index: 1;
+  animation: fadeIn 0.8s ease;
+}
+
+.home-subtitle {
+  font-size: 0.75rem;
+  letter-spacing: 0.4em;
+  color: #c9a84c;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+}
+
+.home-title {
+  font-family: 'Cinzel', serif;
+  font-size: clamp(3rem, 8vw, 6rem);
+  font-weight: 900;
+  line-height: 1;
+  margin-bottom: 2rem;
+  letter-spacing: 0.1em;
+}
+
+.title-deep, .title-soft { color: #f5f5f5; }
+.title-net { color: #3a8fd4; }
+
+.home-description {
+  max-width: 500px;
+  margin: 0 auto 2.5rem;
+  color: #9a9a9a;
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.home-cta {
+  display: inline-block;
+  background: var(--gold);
+  color: #000;
+  padding: 1rem 2.5rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border-radius: 2px;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.home-cta:hover {
+  background: #e2c170;
+  transform: translateY(-2px);
+}
